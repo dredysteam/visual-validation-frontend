@@ -1,0 +1,40 @@
+<div class="flex h-screen bg-gray-100">
+  <!-- Sidebar -->
+  <aside class="w-64 bg-white shadow-lg flex flex-col">
+    <div class="p-4 text-xl font-bold text-blue-600 border-b">Admin Panel</div>
+
+    <nav class="mt-6 flex-1">
+      <a
+        routerLink="dashboard"
+        routerLinkActive="bg-blue-100"
+        class="block px-4 py-2 text-gray-700 hover:bg-blue-50 rounded mb-1"
+        >Dashboard</a
+      >
+      <a
+        routerLink="tests"
+        routerLinkActive="bg-blue-100"
+        class="block px-4 py-2 text-gray-700 hover:bg-blue-50 rounded mb-1"
+        >Tests</a
+      >
+      <a
+        routerLink="baselines"
+        routerLinkActive="bg-blue-100"
+        class="block px-4 py-2 text-gray-700 hover:bg-blue-50 rounded"
+        >Baselines</a
+      >
+    </nav>
+  </aside>
+
+  <!-- Main content -->
+  <div class="flex-1 flex flex-col">
+    <header class="bg-white shadow p-4">
+      <h1 class="text-xl font-semibold text-gray-800">
+        Visual Validation Tool
+      </h1>
+    </header>
+
+    <main class="p-6 flex-1 overflow-y-auto">
+      <router-outlet></router-outlet>
+    </main>
+  </div>
+</div>

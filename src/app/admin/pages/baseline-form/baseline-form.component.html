@@ -1,0 +1,32 @@
+<div class="bg-white shadow rounded-lg p-6 max-w-lg mx-auto">
+  <h3 class="text-xl font-bold mb-4">Upload New Baseline</h3>
+
+  <form (ngSubmit)="submitBaseline()" class="space-y-4">
+    <!-- Name -->
+    <div>
+      <label class="block font-medium mb-1">Baseline Name</label>
+      <input
+        type="text"
+        [(ngModel)]="baselineName"
+        name="baselineName"
+        class="w-full border rounded p-2"
+        placeholder="Enter a name"
+        required
+      />
+    </div>
+
+    <!-- File -->
+    <div>
+      <label class="block font-medium mb-1">Select File</label>
+      <input type="file" required />
+    </div>
+
+    <!-- Submit -->
+    <button
+      type="submit"
+      class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700"
+    >
+      Save Baseline
+    </button>
+  </form>
+</div>
